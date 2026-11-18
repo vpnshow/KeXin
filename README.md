@@ -4,18 +4,17 @@
 
 ![可信云(KeXin)](https://i.eoht.net/logo/kexin_logo.webp "可信云(KeXin)")
 
-可信云(KeXin) 提供全 IEPL 专线机场订阅，常见叫法包括“KeXin VPN”“可信云梯子”和“可信云机场”。套餐覆盖 60GB 月付或年付小包，以及 150GB 至 1.2TB 的多档月度流量；可先按使用周期和每月流量筛选，再结合下方节点说明与测速图判断是否适合自己的网络环境。
-
 > [!NOTE]
 > **30 秒看懂可信云(KeXin)**
 >
-> - **最低门槛**：年费小礼包 60GB/月、¥96/年，折合 ¥8/月；短期使用可选 60GB、¥15 的月付小包。
-> - **核心特点**：套餐页标注全 IEPL 专线，并列有 60+ 专线节点及香港、台湾、新加坡、日本、美国等地区。
-> - **适用场景**：支持主流流媒体、ChatGPT、Gemini、TikTok 及其他 AI 工具；另提供 150GB 至 1.2TB 大流量方案。
-> - **开业优惠**：限时优惠码 `kxy80`，新老用户均可用，具体折扣以结算页为准。
+> [访问官网](https://eoht.net/serve/airport/kexin) · [查看套餐价格](#kexin-vpn-plans) · [查看测速记录](#kexin-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> [查看套餐价格](#kexin-vpn-plans) · [查看测速记录](#kexin-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> - **入门方案**：年费小礼包 ¥96/年、60GB/月；短期使用可选 ¥15、60GB 的月付小包。
+> - **核心特点**：套餐页标注全 IEPL 专线，另有 150GB 至 1.2TB 大流量方案。
+> - **开业优惠**：限时码 `kxy80` 新老用户均可用，具体折扣以结算页为准。
 >
+
+可信云(KeXin) 提供全 IEPL 专线机场订阅，常见叫法包括“KeXin VPN”“可信云梯子”和“可信云机场”。套餐覆盖 60GB 月付或年付小包，以及 150GB 至 1.2TB 的多档月度流量；可先按使用周期和每月流量筛选，再结合下方节点说明与测速图判断是否适合自己的网络环境。
 
 <a id="kexin-official-website"></a>
 
