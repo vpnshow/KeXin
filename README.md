@@ -7,7 +7,7 @@
 > [!NOTE]
 > **30 秒看懂可信云(KeXin)**
 >
-> [访问官网](https://eoht.net/serve/airport/kexin) · [查看套餐价格](#kexin-vpn-plans) · [查看测速记录](#kexin-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/kexin" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐价格](#kexin-vpn-plans) · [查看测速记录](#kexin-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：年费小礼包 ¥96/年、60GB/月；短期使用可选 ¥15、60GB 的月付小包。
 > - **核心特点**：套餐页标注全 IEPL 专线，另有 150GB 至 1.2TB 大流量方案。
